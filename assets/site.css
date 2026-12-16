@@ -76,7 +76,7 @@ main>section:not(.hero){margin-top:clamp(56px,6vw,86px)}
 dt{font-weight:600}
 dd{background:var(--sand);color:#77431a;padding:4px 11px;border-radius:20px;font-size:14px;font-weight:650}
 dd.tested{background:var(--mint);color:var(--green)}
-dd.off{background:var(--sub);color:var(--copy)}
+dd.preview{background:var(--mint);color:var(--green);white-space:nowrap}
 .instructions{margin:0 0 22px;padding-left:24px}
 li{margin-bottom:10px;padding-left:4px}
 li::marker{color:var(--green);font-weight:600}
