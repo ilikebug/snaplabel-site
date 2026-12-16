@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="了解如何连接打印机、校准纸卷位置、处理打印中断和恢复 Snaplabel Pro。">
+<title>Snaplabel 使用帮助</title>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="alternate" hreflang="en" href="../../support/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="../../zh-Hans/support/index.html">
+<link rel="alternate" hreflang="ja" href="../../ja/support/index.html">
+<link rel="alternate" hreflang="ko" href="../../ko/support/index.html">
+<link rel="alternate" hreflang="x-default" href="../../support/index.html">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav wrap">
+<a class="brand" href="../index.html"><img width="37" height="37" src="../../assets/icon.svg" alt="">Snaplabel</a>
+<nav aria-label="主导航"><a aria-current="page" href="../support/index.html">支持</a><a href="../privacy/index.html">隐私</a><a href="mailto:snaplabel.support@gmail.com" class="contact">联系我们 <span aria-hidden="true">↗</span></a></nav>
+<nav class="languages" aria-label="语言"><a href="../../support/index.html" lang="en" hreflang="en">English</a><a href="../../zh-Hans/support/index.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a><a href="../../ja/support/index.html" lang="ja" hreflang="ja">日本語</a><a href="../../ko/support/index.html" lang="ko" hreflang="ko">한국어</a></nav>
+</header>
+<main id="main" class="wrap">
+<section class="hero">
+ <div>
+  <p class="kicker">Snaplabel 支持</p>
+  <h1>需要什么帮助？</h1>
+  <p>了解如何连接打印机、换纸后对齐标签，以及打印中断时如何处理。</p>
+  <div class="actions"><a class="button" href="#printers">查看支持的机型 <span aria-hidden="true">↓</span></a><a href="#first-label">打印第一张标签 →</a></div>
+ </div>
+ <img src="../../assets/printer.svg" width="510" height="320" alt="">
+</section>
+<nav class="topics grid" aria-label="帮助主题">
+ <a href="#connect"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 6 13 11-6 5V2l6 5L5 18"/></svg>连接打印机</a>
+ <a href="#print-quality"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 15 13-13 7 7-13 13zM6 11l3 3m1-7 2 2m2-6 3 3"/></svg>校准打印位置</a>
+ <a href="#completion-unknown"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17H3V8h18v9h-3M6 8V3h12v5M6 14h12v7H6zM17 11h1"/></svg>打印中断</a>
+ <a href="#purchases"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h3"/></svg>Pro 与购买</a>
+</nav>
+<section id="print-quality">
+ <p class="kicker">分步教程</p>
+ <h2>让两边留白一样宽</h2>
+ <p class="lead">每次换纸后，请检查打印位置。连接打印机，把纸卷放正，调整两侧导纸夹。打开<strong>设置 → 打印位置 → 用测试标签校准</strong>。</p>
+ <p class="caption">以下为在 iPhone 上用 Snaplabel 预发布版校准 Phomemo M110 的英文界面截图。<a href="#printers">查看打印机兼容性</a>。</p>
+ <div class="grid steps">
+  <article><a class="shot paper" href="../../assets/paper.png"><img src="../../assets/paper.png" width="1206" height="2622" alt="查看 iPhone 完整截图，已在纸张尺寸中选择 40 × 30 mm 间隙标签"></a>
+   <h3><span>1</span>核对纸张尺寸</h3>
+   <p>量白色贴纸的宽度和走纸方向的长度。尺寸不对时，点<strong>其他尺寸…</strong>修改。核对纸张类型，再点<strong>使用此尺寸</strong>。</p>
+  </article>
+  <article><a class="shot ruler" href="../../assets/ruler.png"><img src="../../assets/ruler.png" width="1206" height="2622" alt="查看刻度尺预览和“打印测试标签”按钮的 iPhone 完整截图"></a>
+   <h3><span>2</span>看刻度尺</h3>
+   <p>点一次<strong>打印测试标签</strong>。用第一个完整可见的数字判断方向，再用边框量偏移。若出纸空白或没有出纸，请选择对应的结果。</p>
+  </article>
+  <article><a class="shot position" href="../../assets/position.png"><img src="../../assets/position.png" width="1206" height="2622" alt="查看“打印位置”的 iPhone 完整截图，可用按钮每次调整 0.5 mm"></a>
+   <h3><span>3</span>检查边框</h3>
+   <p>打一张检查标签，比较白色贴纸两边到黑框外沿的距离。确认四条边都完整、左右留白均匀后再保存。图中的 3 mm 仅为示例。</p>
+  </article>
+ </div>
+ <aside class="tip">
+  <div><h3>有一条竖线没印出来？</h3><p>那一侧先留空。调一格，再检查一次。</p></div>
+  <div class="fix"><i aria-hidden="true"></i><div>缺左边框<strong>向右移 0.5 mm →</strong></div></div>
+  <div class="fix"><i aria-hidden="true"></i><div>缺右边框<strong>← 向左移 0.5 mm</strong></div></div>
+ </aside>
+</section>
+<section class="split" id="printers">
+ <div><p class="kicker">兼容性</p><h2>支持哪些打印机？</h2>
+ <p>在 Snaplabel 打开<strong>设置 → 支持的打印机</strong>，查看当前版本可用的机型。</p></div>
+ <div>
+  <dl class="models">
+   <div><dt>Phomemo M110 (Bluetooth LE)</dt><dd class="beta">Beta</dd></div>
+   <div><dt>Niimbot D110</dt><dd>Beta</dd></div>
+   <div><dt>Niimbot B1</dt><dd>Beta</dd></div>
+   <div><dt>Phomemo T02</dt><dd>Beta</dd></div>
+  </dl>
+  <p><strong>我们用一台 M110 成功打印了标签。</strong>使用 40 × 30 mm 间隙标签，单独打印 50 张，另一次连续打印 20 份。10 张二维码和 10 张 Code 128 条码均扫码正确。</p>
+  <p>M110 支持通过低功耗蓝牙打印，目前为 Beta。效果可能因固件和纸张而异。M110 只能确认数据传输，重打前请先检查出纸情况。</p>
+  <p>Niimbot D110、Niimbot B1 和 Phomemo T02 尚未经过我们的真机测试。请先打一张，确认效果后再继续。</p>
+  <p>暂不支持未列出的机型、仅支持经典蓝牙的打印机、Phomemo M02X 和 4 × 6 物流面单。你仍可设计和预览标签，也可在“支持的打印机”中点<strong>请求</strong>建议添加机型。</p>
+ </div>
+</section>
+<section class="split" id="connect">
+ <div><p class="kicker">蓝牙</p><h2>连接打印机</h2><p>直接从 Snaplabel 连接即可，无需先在 iPhone 设置中配对。</p></div>
+ <div><ol class="instructions">
+  <li>给打印机充好电，放在 iPhone 附近并开机。断开其他手机和打印 App 与打印机的连接。</li>
+  <li>在<strong>创建</strong>页点顶部的打印机栏，按提示允许蓝牙访问。</li>
+  <li>选择对应的打印机。如果设备在<strong>其他附近设备</strong>中，请先核对机身标签上的型号。点<strong>显示所有蓝牙设备</strong>可查看更多有名称的设备。</li>
+ </ol>
+ <details><summary>还是找不到打印机</summary><p>在 iPhone 设置中确认蓝牙已开启，并允许 Snaplabel 访问蓝牙。等打印机空闲后重启，再打开打印机列表。仍然找不到时，打开<strong>设置 → 报告打印问题</strong>。</p></details>
+ </div>
+</section>
+<section id="first-label">
+ <p class="kicker">第一张标签</p>
+ <h2>给剩菜标上日期</h2>
+ <p class="lead">连接打印机前就能设计标签。以下是 iPhone 模拟器上的英文界面示例，使用免费的“保质期至”模板。</p>
+ <div class="grid steps">
+  <article><a class="shot create" href="../../assets/create.png"><img loading="lazy" src="../../assets/create.png" width="1206" height="2622" alt="打开“创建”页面截图，查看“快速模板”中的“保质期至”"></a>
+   <h3><span>1</span>选择模板</h3><p>在<strong>创建</strong>页点<strong>保质期至</strong>。如果没找到，请打开<strong>全部模板</strong>并检查纸张尺寸。</p></article>
+  <article><a class="shot editor" href="../../assets/editor.png"><img loading="lazy" src="../../assets/editor.png" width="1206" height="2622" alt="打开编辑器截图，查看鸡肉示例和“加入标签库”按钮"></a>
+   <h3><span>2</span>修改内容</h3><p>点名称修改食品名，再设置日期。示例中的三天可以修改。点<strong>加入标签库</strong>保存设计。</p></article>
+  <article><a class="shot print" href="../../assets/print-sheet.png"><img loading="lazy" src="../../assets/print-sheet.png" width="1206" height="2622" alt="打开份数设为一份的黑白预览"></a>
+   <h3><span>3</span>先预览一份</h3><p>点<strong>打印</strong>预览，核对尺寸、日期和份数。按提示选择兼容的打印机。再点一次<strong>打印</strong>，检查实纸。</p></article>
+ </div>
+</section>
+<section class="split" id="completion-unknown">
+ <div><p class="kicker">故障排查</p><h2>打印中断</h2></div>
+ <div><h3>重打前，先检查出纸情况。</h3>
+ <p>“已发送”只表示数据已传输。即使缺纸，打印机也可能接收数据。如果打印中断或显示“完成状态未知”，先等机器停稳。数清完整标签，检查有没有半张，装纸后留意是否继续打印缓存内容。</p>
+ <p>Snaplabel 不会自动重试。核清实际出纸后，只补打缺少的标签。</p>
+ <details><summary>打印太淡或内容被裁切</summary><p>检查纸张尺寸并<a href="#print-quality">调整打印位置</a>。缺上边或下边时，先检查走纸和纸长。把内容放在可打印区域内，放大过小的文字。如果机型支持，可调整浓度。大面积黑色可能深浅不均。打印照片时，先比较“抖动”和“阈值”，再调整“亮度”。</p></details>
+ <details id="background-removal"><summary>为什么无法移除照片背景？</summary><p>这项 Pro 功能使用 Apple Vision，适用于运行 iOS 17 或更高版本的受支持 iPhone。请尝试背景简单、主体清晰且单一的照片。</p></details>
+ <details id="beta-report"><summary>如何反馈 Beta 打印结果？</summary><p>按提示选择<strong>报告问题</strong>或<strong>打印正常</strong>。检查报告，删除敏感信息。默认不附加标签预览。可通过邮件发送，或用<strong>复制报告</strong>或<strong>导出报告</strong>自行分享。</p></details>
+ </div>
+</section>
+<section class="split" id="purchases">
+ <div><p class="kicker">付款</p><h2>Pro 与购买</h2></div>
+ <div>
+ <details id="free" open><summary>打印需要购买 Pro 吗？</summary><p>普通打印免费不限量，无水印，无需 Snaplabel 账号。Pro 提供 CSV 批量打印、自动编号和更多模板。可选按月或按年自动续订，也可一次购买终身使用。</p></details>
+ <details id="restore"><summary>如何恢复 Pro？</summary><p>联网并确认使用的是购买时的 Apple 账户，然后在 Snaplabel 打开<strong>设置 → 恢复购买</strong>。</p></details>
+ <details id="refunds"><summary>如何取消订阅或申请退款？</summary><p>打开<strong>iPhone 设置 → 你的姓名 → 订阅</strong>，选择 Snaplabel。退款申请由 Apple 在 <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> 处理。Pro 到期后仍可打印已创建的标签。</p></details>
+ <details id="privacy"><summary>我的标签存在哪里？</summary><p>保存在你的 iPhone 上。设备备份可能包含标签。我们没有运营标签同步服务。<a href="../privacy/index.html">查看隐私政策</a>。</p></details>
+ </div>
+</section>
+<section class="end" id="contact">
+ <div><h2>还需要帮助？</h2><p>请告诉我们打印机型号、纸张尺寸和遇到的问题。若位置有偏差，请将标签和直尺放在一起拍照。分享前请遮挡个人信息。</p></div>
+ <a class="button" href="mailto:snaplabel.support@gmail.com">snaplabel.support@gmail.com ↗</a>
+</section>
+<p class="caption">由 Sylvan Zhang 开发。Snaplabel 与 NIIMBOT 和 Phomemo 无关联。型号名称仅用于识别打印机。</p>
+</main>
+<footer class="wrap">
+<a class="brand" href="../index.html"><img width="30" height="30" src="../../assets/icon.svg" alt="">Snaplabel</a>
+<a href="../support/index.html">支持</a><a href="../privacy/index.html">隐私政策</a>
+<a href="mailto:snaplabel.support@gmail.com">snaplabel.support@gmail.com</a>
+<a href="#top">回到顶部 ↑</a>
+</footer>
+</body>
+</html>
