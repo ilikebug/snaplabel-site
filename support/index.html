@@ -4,135 +4,127 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="data:,">
+<meta name="description" content="Connect a printer, align a label roll, troubleshoot interrupted printing and restore Snaplabel Pro.">
 <title>Snaplabel Support</title>
-<style>
-:root{--bg:#ffffff;--fg:#1d1d1f;--muted:#5f6368;--accent:#0a63c9;--line:#d9dce1;--card:#f5f6f8}
-@media (prefers-color-scheme:dark){:root{--bg:#121214;--fg:#ececf0;--muted:#a3a7ae;--accent:#6cb2ff;--line:#34363c;--card:#1d1e22}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-wrap:break-word}
-.wrap{max-width:46rem;margin:0 auto;padding:1.25rem 1.1rem 3rem}
-header.top{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:.75rem;margin-bottom:1.5rem}
-header.top .brand{font-weight:700;font-size:1.1rem;color:var(--fg);text-decoration:none;margin-right:auto}
-a{color:var(--accent)}
-a.plain{overflow-wrap:anywhere}
-h1{font-size:1.9rem;line-height:1.2;margin:.2rem 0 .6rem}
-h2{font-size:1.3rem;line-height:1.3;margin:2rem 0 .5rem}
-p,ul,ol{margin:.6rem 0}
-ul,ol{padding-left:1.35rem}
-li{margin:.3rem 0}
-.meta{color:var(--muted)}
-.table-wrap{overflow-x:auto;margin:.8rem 0}
-table{border-collapse:collapse;width:100%;min-width:16rem}
-th,td{text-align:left;vertical-align:top;padding:.5rem .6rem;border-bottom:1px solid var(--line)}
-th{background:var(--card)}
-footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
-footer a{margin-right:1rem}
-</style>
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
-<div class="wrap">
-<header class="top">
-  <a class="brand" href="../">Snaplabel</a>
-  <nav><a href="../privacy/">Privacy</a> · <a href="../support/" aria-current="page">Support</a></nav>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav wrap">
+<a class="brand" href="../index.html"><img width="37" height="37" src="../assets/icon.svg" alt="">Snaplabel</a>
+<nav aria-label="Main"><a aria-current="page" href="../support/index.html">Support</a><a href="../privacy/index.html">Privacy</a><a href="mailto:snaplabel.support@gmail.com" class="contact">Contact <span aria-hidden="true">↗</span></a></nav>
 </header>
-<main>
-<h1>Snaplabel Support</h1>
-
-<p>Snaplabel prints labels on Bluetooth thermal label printers from your iPhone. Printing is always free, with no account and no subscription. This page answers common questions. If you still need help, email us at <strong><a class="plain" href="mailto:snaplabel.support@gmail.com">snaplabel.support@gmail.com</a></strong>.</p>
-
-<h2 id="printers">Which printers work?</h2>
-
-
-<div class="table-wrap">
-<table>
-  <thead><tr><th scope="col">Printer</th><th scope="col">Status in Snaplabel</th></tr></thead>
-  <tbody>
-    <tr><td>Niimbot D110</td><td><strong>Beta</strong></td></tr>
-    <tr><td>Niimbot B1</td><td><strong>Beta</strong></td></tr>
-    <tr><td>Phomemo T02</td><td><strong>Beta</strong></td></tr>
-    <tr><td>Phomemo M110 and other models</td><td>Not supported yet</td></tr>
-  </tbody>
-</table>
-</div>
-
-<ul>
-  <li><strong>Tested</strong> means we tested that model on a real printer. Results can still vary with hardware revision, firmware and paper.</li>
-  <li><strong>Beta</strong> means Snaplabel's support for that model is based on open-source protocol work and <strong>has not yet been tested by us on a real printer</strong>. It can print, but alignment, darkness or other details may be off on some printers or firmware versions. Please print one label first and check it.</li>
-  <li><strong>Not supported yet</strong> means printing to that model is turned off. You can still design labels and use the Demo Printer. In the app, go to Settings &gt; Supported Printers and tap <strong>Request</strong> to ask for a model.</li>
-  <li>Not supported: printers that only use "classic" Bluetooth (some older units can't connect to iPhone apps over Bluetooth Low Energy), 4×6 shipping-label printers, and Phomemo M02X.</li>
-  <li>The current list is always in the app under <strong>Settings &gt; Supported Printers</strong>.</li>
-</ul>
-<p>Snaplabel is not affiliated with NIIMBOT or Phomemo. Brand names are used only to identify compatible printers.</p>
-
-<h2 id="beta-report">How do I report how a Beta printer worked?</h2>
-<p>After each print on a Beta printer, Snaplabel shows <strong>"Beta printer — how did it print?"</strong></p>
-<ul>
-  <li>Tap <strong>Report a Problem</strong> if something went wrong, or <strong>It Printed Fine</strong> if it worked.</li>
-  <li>The app prepares a short report (app and iOS version, iPhone model, printer model, paper size, last result). You can read all of it before sending. A label preview image is only attached if you turn it on.</li>
-  <li>Tapping Send opens your Mail app. Nothing is sent until you send the email yourself.</li>
-  <li>No Mail account on your iPhone? Use <strong>Copy Report</strong> or <strong>Export Report</strong> and paste it into any email to <a class="plain" href="mailto:snaplabel.support@gmail.com">snaplabel.support@gmail.com</a>.</li>
-</ul>
-<p>Reports about Beta printers are the fastest way for us to improve them. Photos of the printed label next to a ruler help a lot.</p>
-
-<h2 id="connect">I can't find or connect to my printer</h2>
-<ol>
-  <li><strong>Turn the printer on</strong> and make sure it's charged.</li>
-  <li><strong>Close the official printer app</strong> (or disconnect the printer in it). Most printers accept only one Bluetooth connection at a time. If Snaplabel says <em>"Printer may be connected to another app"</em>, this is usually why.</li>
-  <li><strong>Keep the printer close</strong> to your iPhone.</li>
-  <li><strong>Check Bluetooth access:</strong> iOS Settings &gt; Snaplabel &gt; Bluetooth must be on. If you turned it off, Snaplabel shows <em>"Bluetooth access is off"</em> with a button to open Settings.</li>
-  <li><strong>Check that your model is supported</strong> (see the table above). Snaplabel only lists printers it recognizes.</li>
-  <li>If it still doesn't appear, turn the printer off and on again, then reopen the printer list.</li>
-  <li>Still stuck? In the app, go to Settings &gt; <strong>Report a Print Problem</strong> and send us the report.</li>
-</ol>
-<p>You don't need to pair the printer in iOS Settings &gt; Bluetooth. Snaplabel finds and connects to the printer from inside the app.</p>
-
-<h2 id="print-quality">The print is shifted, cut off, too light or too dark</h2>
-<ul>
-  <li><strong>Check the paper size.</strong> Tap the size in the editor title (for example "40 × 30 mm") and choose the paper that is actually loaded. If the label and the paper don't match, Snaplabel warns you before printing.</li>
-  <li><strong>Keep content inside the printable area.</strong> Items outside it are outlined in red, and the print preview warns you. Some printers have a print head narrower than the paper.</li>
-  <li><strong>The preview shows exactly what is sent</strong> to the printer as black-and-white dots. If the preview looks right but the paper doesn't, please report it with a photo.</li>
-  <li><strong>Density:</strong> where the printer model supports it, choose a density in the print sheet. Some models offer only the default density in Snaplabel for now.</li>
-  <li><strong>Large black areas</strong> (white-on-black text, thick borders, dark photos) may print unevenly and use more battery. Snaplabel shows a reminder but never blocks printing.</li>
-  <li><strong>Small text</strong> may be hard to read on thermal paper. Snaplabel warns when text is very small.</li>
-  <li><strong>Photos:</strong> try switching between <em>Dither</em> and <em>Threshold</em> and adjust <em>Brightness</em>.</li>
-</ul>
-<p>If the result is clearly wrong on a Beta printer, please use <strong>Report a Problem</strong>. It helps us fix that model.</p>
-
-<h2 id="completion-unknown">A print stopped or says "Completion unknown"</h2>
-<p>Snaplabel never reprints automatically, because a printer may still finish data it already received. If you see <em>"Completion unknown — check printer before reprinting"</em> or <em>"Sent — check printer"</em>, look at the printer and the paper first, then print again only if you need to. <em>"Sent — check printer"</em> means the data was delivered to the printer, not that the label is guaranteed to be on paper.</p>
-
-<h2 id="free">Is printing really free?</h2>
-<p>Yes. Printing is free and unlimited, with no watermark and no daily limit, including labels made with Pro templates, icons or effects, even after a refund. <strong>Snaplabel Pro</strong> is an optional one-time purchase that unlocks extra creative tools (more templates and fonts, more icons and borders, auto numbering, white-on-black and vertical text, photo background removal) and automation (CSV batch printing, Home Screen widgets, Siri and Shortcuts). There is no subscription.</p>
-
-<h2 id="restore">Restore Purchases</h2>
-<p>If you bought Pro before (on this iPhone or another device using the same Apple Account):</p>
-<ol>
-  <li>Make sure you're connected to the internet and signed in to the App Store with the Apple Account you used to buy Pro.</li>
-  <li>In Snaplabel, go to <strong>Settings &gt; Restore Purchases</strong>.</li>
-</ol>
-<p>Pro keeps working offline once it's on your iPhone. If Family Sharing is available for Pro and the buyer has turned on purchase sharing, family members can use Restore Purchases too. If Restore says <em>"No previous purchase found"</em>, check that you're using the right Apple Account.</p>
-
-<h2 id="refunds">Refunds</h2>
-<p>Purchases are made through Apple, so refunds are handled by Apple, not by us. You can request one at <strong>reportaproblem.apple.com</strong> or from your purchase history in the App Store. If Pro is refunded, Pro tools lock again, but every label you already made stays editable and printable for free.</p>
-
-<h2 id="background-removal">Background removal doesn't work</h2>
-<p>Background removal runs on your iPhone using Apple's Vision framework and needs iOS 17 or later. It may not be available on every device. If it isn't, Snaplabel shows <em>"Background removal isn't available on this device."</em> It works best on photos with a clear subject.</p>
-
-<h2 id="privacy">Privacy</h2>
-<p>Snaplabel has no account, no ads, no analytics and no tracking. Your labels stay on your iPhone (and in your own iPhone backups). Bluetooth is used only to connect to your printer. Read the full policy: <a class="plain" href="https://ilikebug.github.io/snaplabel-site/privacy/">https://ilikebug.github.io/snaplabel-site/privacy/</a></p>
-
-<h2 id="contact">Contact</h2>
-<p>Email: <strong><a class="plain" href="mailto:snaplabel.support@gmail.com">snaplabel.support@gmail.com</a></strong></p>
-<p>Please include your iPhone model, iOS version, printer model and what you saw. The in-app report (Settings &gt; Report a Print Problem) fills this in for you.</p>
-<p>Snaplabel is made by Sylvan Zhang.</p>
+<main id="main" class="wrap">
+<section class="hero">
+ <div>
+  <p class="kicker">Snaplabel support</p>
+  <h1>How can we help?</h1>
+  <p>Set up your printer, line up a new roll or find out what to do when a label stops halfway.</p>
+  <div class="actions"><a class="button" href="#printers">Check my printer <span aria-hidden="true">↓</span></a><a href="#first-label">Print my first label →</a></div>
+ </div>
+ <img src="../assets/printer.svg" width="510" height="320" alt="">
+</section>
+<nav class="topics grid" aria-label="Help topics">
+ <a href="#connect"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 6 13 11-6 5V2l6 5L5 18"/></svg>Connect a printer</a>
+ <a href="#print-quality"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 15 13-13 7 7-13 13zM6 11l3 3m1-7 2 2m2-6 3 3"/></svg>Fix alignment</a>
+ <a href="#completion-unknown"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17H3V8h18v9h-3M6 8V3h12v5M6 14h12v7H6zM17 11h1"/></svg>Printing stopped</a>
+ <a href="#purchases"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h3"/></svg>Pro &amp; purchases</a>
+</nav>
+<section id="print-quality">
+ <p class="kicker">Step by step</p>
+ <h2>Get the edges just right</h2>
+ <p class="lead">Check alignment after changing rolls. Connect your printer and load the roll straight between the guides. Open <strong>Settings → Print Position → Calibrate with Test Label</strong>.</p>
+ <p class="caption">These iPhone screenshots show a development unit. M110 printing is currently unavailable. <a href="#printers">See available models</a>.</p>
+ <div class="grid steps">
+  <article><a class="shot paper" href="../assets/paper.png"><img src="../assets/paper.png" width="1206" height="2622" alt="View full iPhone screenshot of Paper Size with 40 × 30 mm gap labels selected"></a>
+   <h3><span>1</span>Match your paper</h3>
+   <p>Measure the white sticker across the roll and along the feed. If the size is wrong, tap <strong>Other size…</strong> to change it. Check the paper type, then tap <strong>Use This Size</strong>.</p>
+  </article>
+  <article><a class="shot ruler" href="../assets/ruler.png"><img src="../assets/ruler.png" width="1206" height="2622" alt="View full iPhone screenshot of the ruler preview and Print Test Label button"></a>
+   <h3><span>2</span>Read the ruler</h3>
+   <p>Tap <strong>Print Test Label</strong> once. The first fully visible number shows direction. Use the border to measure the shift. If the label is blank or missing, choose the matching result.</p>
+  </article>
+  <article><a class="shot position" href="../assets/position.png"><img src="../assets/position.png" width="1206" height="2622" alt="View full iPhone screenshot of Print Position with half-millimeter adjustment buttons"></a>
+   <h3><span>3</span>Check the border</h3>
+   <p>Print a check label. Compare the space from each white sticker edge to the outside of the black frame. Aim for four complete lines and even margins. Save only after checking the paper. The 3 mm shown is just an example.</p>
+  </article>
+ </div>
+ <aside class="tip">
+  <div><h3>Missing a vertical line?</h3><p>Leave that measurement blank. Adjust one step, then check again.</p></div>
+  <div class="fix"><i aria-hidden="true"></i><div>Left edge missing<strong>Move right 0.5 mm →</strong></div></div>
+  <div class="fix"><i aria-hidden="true"></i><div>Right edge missing<strong>← Move left 0.5 mm</strong></div></div>
+ </aside>
+</section>
+<section class="split" id="printers">
+ <div><p class="kicker">Compatibility</p><h2>Which printers work?</h2>
+ <p>Check <strong>Settings → Supported Printers</strong> for your version. Look for an exact model match before buying a printer.</p></div>
+ <div>
+  <dl class="models">
+   <div><dt>Niimbot D110</dt><dd>Beta</dd></div>
+   <div><dt>Niimbot B1</dt><dd>Beta</dd></div>
+   <div><dt>Phomemo T02</dt><dd>Beta</dd></div>
+   <div><dt>Phomemo M110</dt><dd class="off">Not supported yet</dd></div>
+  </dl>
+  <p>Beta support is based on open-source protocol work. We haven’t tested these models on hardware. Start with one label and check the paper before printing more.</p>
+  <p>Unlisted models, classic Bluetooth-only printers, Phomemo M02X and 4 × 6 shipping labels are unsupported. You can still design and preview labels. Use <strong>Request</strong> in Supported Printers to suggest a model.</p>
+ </div>
+</section>
+<section class="split" id="connect">
+ <div><p class="kicker">Bluetooth</p><h2>Connect a printer</h2><p>Start in Snaplabel. You can skip pairing in iPhone Settings.</p></div>
+ <div><ol class="instructions">
+  <li>Charge your printer and switch it on near your iPhone. Disconnect it from other phones and printer apps.</li>
+  <li>On the <strong>Create</strong> tab, tap the printer bar at the top. Allow Bluetooth access when asked.</li>
+  <li>Choose the correct printer. If it appears under <strong>Other nearby devices</strong>, verify the model on its label before selecting it. <strong>Show all Bluetooth devices</strong> can reveal more named devices.</li>
+ </ol>
+ <details><summary>My printer still doesn’t appear</summary><p>Check Bluetooth is on and Snaplabel has Bluetooth access in iPhone Settings. Once the printer is idle, restart it and open the printer list again. If that fails, use <strong>Settings → Report a Print Problem</strong>.</p></details>
+ </div>
+</section>
+<section id="first-label">
+ <p class="kicker">Your first label</p>
+ <h2>Put a date on leftovers</h2>
+ <p class="lead">You can design a label before connecting a printer. These iPhone simulator examples use the free Use By template.</p>
+ <div class="grid steps">
+  <article><a class="shot create" href="../assets/create.png"><img loading="lazy" src="../assets/create.png" width="1206" height="2622" alt="Open the Create screen showing Use By under Quick Templates"></a>
+   <h3><span>1</span>Pick a template</h3><p>In <strong>Create</strong>, tap <strong>Use By</strong>. If you don’t see it, open <strong>All Templates</strong> and check the paper size.</p></article>
+  <article><a class="shot editor" href="../assets/editor.png"><img loading="lazy" src="../assets/editor.png" width="1206" height="2622" alt="Open the editor with the Chicken example and Add to Library"></a>
+   <h3><span>2</span>Make it yours</h3><p>Tap the item name to edit it. Set the dates you want to use. Three days is an editable example. Tap <strong>Add to Library</strong> to keep the design.</p></article>
+  <article><a class="shot print" href="../assets/print-sheet.png"><img loading="lazy" src="../assets/print-sheet.png" width="1206" height="2622" alt="Open the black-and-white preview with Copies set to one"></a>
+   <h3><span>3</span>Preview one copy</h3><p>Tap <strong>Print</strong> to preview the label. Check the size, dates and copies. If prompted, choose a compatible printer. Tap <strong>Print</strong> once and check the paper.</p></article>
+ </div>
+</section>
+<section class="split" id="completion-unknown">
+ <div><p class="kicker">Troubleshooting</p><h2>Printing stopped</h2></div>
+ <div><h3>Check the paper before reprinting.</h3>
+ <p>“Sent” confirms data transfer. A printer can accept data even when it’s out of paper. If printing stops, or you see “Completion unknown”, wait until the printer is idle. Count complete labels, check for partial ones and watch for buffered output after reloading.</p>
+ <p>Snaplabel won’t automatically retry the job. Reprint only the missing labels once you know what came out.</p>
+ <details><summary>My print is faint or cut off</summary><p>Check the paper size and <a href="#print-quality">adjust alignment</a>. If a top or bottom line is missing, check feed and paper length first. Keep content inside the printable area. Increase very small text and adjust density if your printer offers it. Large black areas can print unevenly. For photos, compare Dither and Threshold, then adjust Brightness.</p></details>
+ <details id="background-removal"><summary>Why can’t I remove a photo background?</summary><p>This Pro tool uses Apple Vision on supported iPhones running iOS 17 or later. Try a photo with one distinct subject against a simple background.</p></details>
+ <details id="beta-report"><summary>How can I report a Beta print?</summary><p>Choose <strong>Report a Problem</strong> or <strong>It Printed Fine</strong> when prompted. Review the report and remove sensitive details. Label previews are off by default. Send from the mail composer or use <strong>Copy Report</strong> or <strong>Export Report</strong> to share it yourself.</p></details>
+ </div>
+</section>
+<section class="split" id="purchases">
+ <div><p class="kicker">Billing</p><h2>Pro &amp; purchases</h2></div>
+ <div>
+ <details id="free" open><summary>Do I need Pro to print?</summary><p>Ordinary printing is free and unlimited, with no watermark or Snaplabel account. Pro adds tools like CSV batch printing, automatic numbering and extra templates. Choose a monthly or yearly auto-renewing subscription or a one-time lifetime purchase.</p></details>
+ <details id="restore"><summary>How do I restore Pro?</summary><p>Connect to the internet, check that you’re using the Apple Account that made the purchase and open <strong>Settings → Restore Purchases</strong> in Snaplabel.</p></details>
+ <details id="refunds"><summary>How do I cancel or request a refund?</summary><p>Open <strong>iPhone Settings → your name → Subscriptions</strong> and choose Snaplabel. Apple handles refund requests at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. You can still print labels you already made if Pro ends.</p></details>
+ <details id="privacy"><summary>Where are my labels stored?</summary><p>On your iPhone. Device backups may include your labels. We don’t operate a label sync service. <a href="../privacy/index.html">Read our privacy policy</a>.</p></details>
+ </div>
+</section>
+<section class="end" id="contact">
+ <div><h2>Still need help?</h2><p>Tell us your printer model, paper size and what happened. A photo next to a ruler helps with alignment. Please hide private information first.</p></div>
+ <a class="button" href="mailto:snaplabel.support@gmail.com">snaplabel.support@gmail.com ↗</a>
+</section>
+<p class="caption">Made by Sylvan Zhang. Snaplabel is independent of NIIMBOT and Phomemo. Model names identify printers only.</p>
 </main>
-<footer>
-  <a href="../">Snaplabel</a><a href="../privacy/">Privacy Policy</a><a href="../support/">Support</a>
+<footer class="wrap">
+<a class="brand" href="../index.html"><img width="30" height="30" src="../assets/icon.svg" alt="">Snaplabel</a>
+<a href="../support/index.html">Support</a><a href="../privacy/index.html">Privacy policy</a>
+<a href="mailto:snaplabel.support@gmail.com">snaplabel.support@gmail.com</a>
+<a href="#top">Back to top ↑</a>
 </footer>
-</div>
 </body>
 </html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F8A75"/><stop offset="1" stop-color="#1B5447"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="22" stdDeviation="26" flood-color="#06231C" flood-opacity="0.35"/></filter>
+<filter id="fsh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="-10" dy="-6" stdDeviation="12" flood-color="#06231C" flood-opacity="0.3"/></filter>
+<linearGradient id="flap" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C9DDD7"/><stop offset="1" stop-color="#EEF5F3"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<g transform="translate(512 512) scale(1.1) translate(-512 -512) rotate(-8 512 512)">
+<path filter="url(#sh)" fill="#FFFFFF" d="M296 292H728Q792 292 792 356V580L640 732H296Q232 732 232 668V356Q232 292 296 292Z"/>
+<rect x="300" y="384" width="330" height="60" rx="30" fill="#1D5A4D"/>
+<rect x="300" y="482" width="400" height="38" rx="19" fill="#A8C7BE"/>
+<rect x="300" y="548" width="250" height="38" rx="19" fill="#A8C7BE"/>
+<path filter="url(#fsh)" fill="url(#flap)" d="M792 580L640 732Q646 640 666 612Q690 590 792 580Z"/>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 320" fill="none">
+ <defs>
+  <linearGradient id="body" x1=".2" y1="0" x2=".75" y2="1"><stop stop-color="#56b196"/><stop offset=".6" stop-color="#21836e"/><stop offset="1" stop-color="#105448"/></linearGradient>
+  <linearGradient id="lid" x2=".2" y2="1"><stop stop-color="#fffffc"/><stop offset=".75" stop-color="#fcfcf6"/><stop offset="1" stop-color="#ccded5"/></linearGradient>
+  <linearGradient id="sheet" x2="0" y2="1"><stop stop-color="#becfc5"/><stop offset=".14" stop-color="#fff"/><stop offset="1" stop-color="#fffef7"/></linearGradient>
+  <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="1" dy="7" stdDeviation="6" flood-color="#123f33" flood-opacity=".2"/></filter>
+ </defs>
+ <circle cx="256" cy="160" r="143" fill="#b1e5cb"/>
+ <path d="M12 228C60 279 163 175 85 162S108 326 229 240 465 161 495 72" stroke="#40977e" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 8"/>
+ <g transform="rotate(-8 252 162)">
+  <ellipse cx="254" cy="239" rx="137" ry="25" fill="#326456" opacity=".25" filter="url(#blur)"/>
+  <g filter="url(#shadow)">
+   <rect x="127" y="72" width="252" height="164" rx="45" fill="url(#body)"/>
+   <path d="M129 128V98q0-47 46-47h156q46 0 46 47v30q0 35-36 35H165q-36 0-36-35Z" fill="#145345"/>
+   <path d="M128 121l6-34q7-42 48-42h142q41 0 48 42l6 34q2 34-36 34H164q-38 0-36-34Z" fill="url(#lid)" stroke="#f5fff9" stroke-width="2"/>
+   <rect x="154" y="124" width="198" height="19" rx="9.5" fill="#c3d9d0"/>
+   <rect x="156" y="126" width="194" height="15" rx="7.5" fill="#11352e"/>
+   <path d="M231 81q0-5 5-5h33q5 0 5 5v18l-9 8h-29q-5 0-5-5Z" fill="#6da492"/>
+   <path d="M238 86h17m-17 6h26" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+   <circle cx="334" cy="85" r="10" stroke="#c4d9cf" stroke-width="3" fill="#fff"/><circle cx="307" cy="85" r="4" fill="#1a956a"/>
+   <path d="M144 178v24m6-24v24m6-24v24" stroke="#155e50" stroke-width="3" stroke-linecap="round"/>
+   <circle cx="355" cy="189" r="9" fill="#0e5145"/><circle cx="355" cy="188" r="6" fill="#ffbd69"/>
+  </g>
+  <g filter="url(#shadow)">
+   <path d="M169 134h168v126q0 20-14 28H155q14-10 14-28Z" fill="url(#sheet)"/>
+   <path d="M171 150h165m-167 121h165" stroke="#b9c9be" stroke-dasharray="5 4" stroke-width="2"/>
+   <rect x="180" y="161" width="146" height="98" rx="9" stroke="#23433a" stroke-width="2"/>
+   <g fill="#19382e" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="254" y="187" font-size="11" font-weight="700" letter-spacing="3">PANTRY</text>
+    <text x="253" y="215" font-size="22" font-weight="700" letter-spacing="-.9">Rolled oats</text>
+    <path d="M210 227h3v17h-3zm5 0h1v17h-1zm4 0h4v17h-4zm6 0h2v17h-2zm4 0h1v17h-1zm4 0h5v17h-5zm8 0h2v17h-2zm5 0h3v17h-3zm5 0h1v17h-1zm4 0h5v17h-5zm7 0h1v17h-1zm4 0h3v17h-3zm5 0h4v17h-4zm6 0h2v17h-2zm6 0h1v17h-1zm3 0h4v17h-4zm7 0h2v17h-2z"/>
+   </g>
+  </g>
+ </g>
+ <g stroke="#185d50" stroke-width="4" stroke-linecap="round"><path d="M75 73l13 10m9-34 5 17m-43 35 16 2m348 79 15-12m-14 28 21 1"/></g>
+ <g transform="translate(369 28) rotate(14 39 39)" filter="url(#shadow)">
+  <rect width="73" height="73" rx="22" fill="#ffcc84" stroke="#fff" stroke-width="5"/>
+  <path d="M35 54V18l13 12-24 18m11 6L48 43 24 25" stroke="#393626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <path d="M112 224q0 16 16 16-16 0-16 16 0-16-16-16 16 0 16-16Z" fill="#f5a64e"/>
+</svg>
