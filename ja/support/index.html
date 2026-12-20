@@ -41,7 +41,27 @@
 </nav>
 <section id="print-quality">
  <p class="kicker">ステップガイド</p>
- <h2>左右の余白をそろえる</h2>
+ <h2 id="roll-check">左右の余白をそろえる</h2>
+ <p class="lead">ロールをまっすぐに置き、ガイドを用紙の両端に軽く当てます。Snaplabel 1.1 の印刷プレビューで<strong>用紙交換後の位置確認</strong> → <strong>印刷位置を簡単に確認</strong>をタップ。確認ラベルを1枚印刷して、白いラベルの左右の余白を比べます。</p>
+ <p class="caption">外側の輪郭はラベルの縁です。調整の前後で縁から黒枠の外側までの余白を比べます。図はずれを大きく示しています。調整は 0.5 mm 刻みです。</p>
+ <div class="alignment-guide">
+  <article><svg class="alignment-example" aria-hidden="true" viewBox="0 0 360 94" fill="none" stroke="currentColor" stroke-width="2">
+   <rect x="5" y="6" width="144" height="82" rx="9"/><rect x="211" y="6" width="144" height="82" rx="9"/>
+   <path d="M6 17H118V77H6" stroke-dasharray="5 3"/><rect x="226" y="17" width="114" height="60"/>
+   <path d="M165 47h30m-10-10 10 10-10 10M42 38h44m-44 10h44m-44 10h26M261 38h44m-44 10h44m-44 10h26" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+   <h3>全体が左にずれている</h3><p>右の余白が広い場合は印刷位置を右に0.5 mm動かします。左が広ければ左へ。もう一度印刷して確認してから保存します。ずれが毎回違う場合は、先にロールを確認してください。</p>
+  </article>
+  <article><svg class="alignment-example" aria-hidden="true" viewBox="0 0 360 94" fill="none" stroke="currentColor" stroke-width="2">
+   <rect x="5" y="6" width="144" height="82" rx="9"/><rect x="211" y="6" width="144" height="82" rx="9"/>
+   <rect x="7" y="17" width="127" height="60" stroke-dasharray="5 3"/><rect x="226" y="17" width="114" height="60"/>
+   <path d="M165 47h30m-10-10 10 10-10 10M57 38h44m-44 10h44m-44 10h26M261 38h44m-44 10h44m-44 10h26" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+   <h3>左の枠線だけが端に近い</h3><p>エディタで枠を選択し、<strong>枠線を微調整</strong>で<strong>左</strong>の値を0.5 mm増やします。プレビューしてから適用してください。文字やバーコード、ほかの3辺は動きません。</p>
+  </article>
+ </div>
+ <p>連番なしで2枚印刷するなら、<strong>まず1枚試し刷り</strong>をタップ。使える1枚を枚数に含めたら残り1枚、見本として取り分けたら2枚を確認して印刷します。位置確認用のラベルは枚数に含まれません。</p>
+ <h3 class="full-calibration">通常の位置調整とバージョン1.0の手順</h3>
  <p class="lead">ロールを交換したら印刷位置を確認しましょう。プリンターを接続し、ガイドの間にロールをまっすぐセットします。<strong>設定 → 印刷位置 → テストラベルで調整</strong>を開きます。</p>
  <p class="caption">以下は Snaplabel のリリース前のバージョンで Phomemo M110 を調整したときの iPhone の英語画面です。<a href="#printers">プリンターの対応状況を確認</a>。</p>
  <div class="grid steps">
@@ -116,7 +136,7 @@
 <section class="split" id="purchases">
  <div><p class="kicker">お支払い</p><h2>Pro と購入</h2></div>
  <div>
- <details id="free" open><summary>印刷に Pro は必要ですか？</summary><p>通常の印刷は無料で回数制限や透かしはなく、Snaplabel アカウントも不要です。Pro では CSV 一括印刷、自動連番、追加テンプレートが使えます。月額または年額の自動更新サブスクリプションか、買い切りの永久利用を選べます。</p></details>
+ <details id="free" open><summary>印刷に Pro は必要ですか？</summary><p>通常印刷は無料・無制限で透かしも登録もありません。CSVの読み込み、列の設定、全行のプレビューと試し刷り1枚は無料です。用紙を確認してから枚数に含めてください。Proでは一括印刷、数量列、列の保存、リストの貼り付け、追加印刷に対応します。月額・年額の自動更新または買い切りを選べます。</p></details>
  <details id="restore"><summary>Pro を復元するには？</summary><p>インターネットに接続し、購入時の Apple Account を使っていることを確認してから、Snaplabel の<strong>設定 → 購入を復元</strong>を開きます。</p></details>
  <details id="refunds"><summary>解約や返金を申請するには？</summary><p><strong>iPhone の設定 → 自分の名前 → サブスクリプション</strong>で Snaplabel を選びます。返金は Apple が <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> で受け付けています。Pro 終了後も作成済みのラベルは印刷できます。</p></details>
  <details id="privacy"><summary>ラベルの保存先は？</summary><p>お使いの iPhone に保存され、端末のバックアップに含まれる場合があります。当方はラベル同期サービスを運営していません。<a href="../privacy/index.html">プライバシーポリシーを読む</a>。</p></details>
